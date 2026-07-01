@@ -1,0 +1,1286 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belgium Campus iTversity — Homepage concept</title>
+    <meta name="description"
+        content="Belgium Campus iTversity: accredited IT qualifications, three campuses, strong industry partnerships, and graduate-focused support.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        /* --- BASE STYLE GUIDE VARIABLES --- */
+        :root {
+            --turquoise: #2AD2C9;
+            --black: #000000;
+            --near-black: #141517;
+            --white: #FFFFFF;
+            --yellow: #FFCB2F;
+            --magenta: #C51E62;
+            --red: #EB473E;
+            --gray-100: #F5F5F5;
+            --gray-200: #E8E8E8;
+            --gray-400: #AAAAAA;
+            --gray-600: #666666;
+            --gray-800: #333333;
+
+            --font-heading: 'Bebas Neue', 'Impact', sans-serif;
+            --font-body: 'ITC Avant Garde Gothic', 'Century Gothic', 'Trebuchet MS', 'Inter', sans-serif;
+
+            --space-2: 8px;
+            --space-3: 12px;
+            --space-4: 16px;
+            --space-6: 24px;
+            --space-8: 32px;
+            --space-10: 40px;
+            --space-12: 48px;
+            --space-16: 64px;
+            --space-20: 80px;
+            --space-24: 96px;
+
+            --radius-md: 4px;
+            --radius-lg: 8px;
+            --radius-pill: 100px;
+
+            --max-width: 1200px;
+            --col-gap: 24px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background: var(--white);
+            color: var(--black);
+            line-height: 1.6;
+            font-size: 16px;
+        }
+
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 var(--space-4);
+        }
+
+        .section {
+            padding: var(--space-24) 0;
+        }
+
+        .section-dark {
+            background: var(--near-black);
+            color: var(--white);
+        }
+
+        .section-light {
+            background: var(--gray-100);
+        }
+
+        .section-tint {
+            background: linear-gradient(180deg, rgba(42, 210, 201, 0.06) 0%, var(--white) 48%);
+        }
+
+        /* --- TYPOGRAPHY --- */
+        .h1 {
+            font-family: var(--font-heading);
+            font-size: 56px;
+            line-height: 1;
+            letter-spacing: 0.03em;
+            margin-bottom: var(--space-4);
+        }
+
+        .h2 {
+            font-family: var(--font-heading);
+            font-size: 48px;
+            line-height: 1.05;
+            letter-spacing: 0.02em;
+            margin-bottom: var(--space-6);
+            text-align: center;
+        }
+
+        .h3 {
+            font-family: var(--font-heading);
+            font-size: 24px;
+            letter-spacing: 0.02em;
+            margin-bottom: var(--space-3);
+        }
+
+        .lead {
+            font-size: 18px;
+            color: var(--gray-600);
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto var(--space-12) auto;
+        }
+
+        .section-dark .lead {
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .h2-left {
+            text-align: left;
+        }
+
+        .section > .container > .h2:not(.h2-left)::after {
+            content: '';
+            display: block;
+            width: 48px;
+            height: 3px;
+            background: var(--turquoise);
+            margin: var(--space-4) auto 0;
+        }
+
+        /* --- BADGES & PILLS (style guide) --- */
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            padding: 3px 10px;
+            border-radius: var(--radius-pill);
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+        }
+
+        .badge-turquoise {
+            background: rgba(42, 210, 201, 0.2);
+            color: #0d6b66;
+        }
+
+        .badge-yellow {
+            background: var(--yellow);
+            color: var(--black);
+            border: 1px solid rgba(0, 0, 0, 0.18);
+        }
+
+        .badge-dark {
+            background: rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.85);
+        }
+
+        .hero-meta {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: var(--space-3);
+            margin-top: var(--space-10);
+        }
+
+        .hero-meta .badge {
+            padding: 6px 14px;
+            font-size: 12px;
+            letter-spacing: 0.05em;
+        }
+
+        .hero-eyebrow {
+            font-size: 11px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--turquoise);
+            margin-bottom: var(--space-6);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: var(--space-3);
+        }
+
+        .hero-eyebrow::before {
+            content: '';
+            width: 28px;
+            height: 1px;
+            background: var(--turquoise);
+        }
+
+        .intro-band {
+            background: var(--near-black);
+            color: rgba(255, 255, 255, 0.75);
+            padding: var(--space-8) 0;
+            border-top: 1px solid rgba(42, 210, 201, 0.2);
+        }
+
+        .intro-band .container {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: var(--space-6);
+        }
+
+        .intro-band p {
+            max-width: 560px;
+            font-size: 16px;
+            line-height: 1.65;
+            margin: 0;
+        }
+
+        .intro-band strong {
+            color: var(--white);
+        }
+
+        .intro-band-aside {
+            font-family: var(--font-heading);
+            font-size: 22px;
+            letter-spacing: 0.08em;
+            color: var(--turquoise);
+            white-space: nowrap;
+        }
+
+        .card-meta {
+            font-size: 12px;
+            color: var(--gray-600);
+            margin-top: calc(-1 * var(--space-2));
+            margin-bottom: var(--space-4);
+            line-height: 1.45;
+        }
+
+        .story-role {
+            font-size: 12px;
+            color: var(--gray-600);
+            margin-top: var(--space-2);
+        }
+
+        .campus-list {
+            margin: var(--space-3) 0 0 0;
+            padding-left: var(--space-4);
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.55);
+            line-height: 1.5;
+        }
+
+        .campus-list li {
+            margin-bottom: var(--space-2);
+        }
+
+        .news-row-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            flex-wrap: wrap;
+            gap: var(--space-4);
+            margin-bottom: var(--space-4);
+        }
+
+        .form-note {
+            font-size: 12px;
+            color: var(--gray-600);
+            margin-top: var(--space-4);
+            line-height: 1.45;
+        }
+
+        .partner-lead {
+            max-width: 560px;
+            margin: 0 auto var(--space-6);
+            font-size: 16px;
+            color: var(--gray-600);
+            line-height: 1.65;
+        }
+
+        .stat-chips {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: var(--space-4);
+            margin-top: var(--space-8);
+            margin-bottom: var(--space-2);
+        }
+
+        .stat-chip {
+            text-align: center;
+            padding: var(--space-4) var(--space-6);
+            border-radius: var(--radius-lg);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            background: rgba(255, 255, 255, 0.04);
+            min-width: 120px;
+        }
+
+        .stat-chip b {
+            display: block;
+            font-family: var(--font-heading);
+            font-size: 28px;
+            letter-spacing: 0.04em;
+            color: var(--turquoise);
+            line-height: 1.1;
+        }
+
+        .stat-chip span {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: rgba(255, 255, 255, 0.45);
+        }
+
+        /* --- BUTTONS --- */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: var(--space-2);
+            font-family: var(--font-body);
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            border-radius: var(--radius-md);
+            cursor: pointer;
+            border: 2px solid transparent;
+            transition: all 0.15s;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        .btn-lg {
+            padding: 14px 32px;
+            font-size: 14px;
+        }
+
+        .btn-md {
+            padding: 10px 24px;
+        }
+
+        .btn-sm {
+            padding: 8px 16px;
+            font-size: 12px;
+        }
+
+        .btn-primary {
+            background: var(--turquoise);
+            color: var(--black);
+            border-color: var(--turquoise);
+        }
+
+        .btn-primary:hover {
+            background: #22B8B0;
+            border-color: #22B8B0;
+        }
+
+        .btn-outline-white {
+            background: transparent;
+            color: var(--white);
+            border-color: var(--white);
+        }
+
+        .btn-outline-white:hover {
+            background: var(--white);
+            color: var(--black);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--black);
+            border-color: var(--black);
+        }
+
+        .btn-secondary:hover {
+            background: var(--black);
+            color: var(--white);
+        }
+
+        /* --- NAVIGATION --- */
+        .navbar {
+            background: var(--black);
+            padding: var(--space-4) 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .navbar .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .nav-brand {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .nav-logo {
+            font-family: var(--font-heading);
+            font-size: 24px;
+            color: var(--white);
+            text-decoration: none;
+            letter-spacing: 0.04em;
+        }
+
+        .nav-logo span {
+            color: var(--turquoise);
+        }
+
+        .nav-tagline {
+            display: block;
+            font-size: 10px;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.38);
+            margin-top: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: var(--space-6);
+            align-items: center;
+        }
+
+        .nav-link {
+            font-size: 13px;
+            font-weight: 500;
+            color: rgba(255, 255, 255, 0.65);
+            text-decoration: none;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            transition: color 0.2s;
+        }
+
+        .nav-link:hover {
+            color: var(--turquoise);
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            background: var(--black);
+            position: relative;
+            padding: var(--space-20) 0 var(--space-24);
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image:
+                linear-gradient(rgba(42, 210, 201, 0.05) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(42, 210, 201, 0.05) 1px, transparent 1px);
+            background-size: 48px 48px;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: -100px;
+            right: -80px;
+            width: 420px;
+            height: 420px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(42, 210, 201, 0.12) 0%, transparent 68%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.82)), url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1920&q=80') center/cover;
+            opacity: 0.55;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            text-align: center;
+            margin: 0 auto;
+        }
+
+        .hero-title {
+            font-family: var(--font-heading);
+            font-size: clamp(48px, 8vw, 80px);
+            line-height: 0.95;
+            color: var(--white);
+            letter-spacing: 0.02em;
+            margin-bottom: var(--space-6);
+        }
+
+        .hero-title span {
+            color: var(--turquoise);
+        }
+
+        .hero-subtitle {
+            font-size: 20px;
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: var(--space-8);
+        }
+
+        .hero-ctas {
+            display: flex;
+            gap: var(--space-4);
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        @media (max-width: 900px) {
+
+            .grid-2,
+            .grid-3 {
+                grid-template-columns: 1fr;
+            }
+
+            .footer .grid-3 {
+                grid-template-columns: 1fr !important;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: flex-end;
+                gap: var(--space-3);
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                gap: var(--space-4);
+                align-items: flex-start;
+            }
+        }
+
+        /* --- GRIDS & CARDS --- */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: var(--col-gap);
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: var(--col-gap);
+        }
+
+        .card {
+            border: 1px solid var(--gray-200);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            background: var(--white);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-img {
+            height: 200px;
+            background: var(--gray-200);
+            background-size: cover;
+            background-position: center;
+        }
+
+        .card-body {
+            padding: var(--space-6);
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-tag {
+            font-size: 10px;
+            font-weight: 600;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--turquoise);
+            margin-bottom: var(--space-2);
+            display: block;
+        }
+
+        .card-text {
+            color: var(--gray-600);
+            font-size: 14px;
+            margin-bottom: var(--space-6);
+            flex-grow: 1;
+        }
+
+        .card-link {
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--turquoise);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            margin-top: auto;
+        }
+
+        /* --- PILLARS --- */
+        .pillar-icon {
+            width: 48px;
+            height: 48px;
+            background: rgba(42, 210, 201, 0.1);
+            color: var(--turquoise);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: var(--radius-md);
+            font-size: 24px;
+            margin: 0 auto var(--space-4) auto;
+        }
+
+        .pillar-text {
+            text-align: center;
+        }
+
+        .pillar-text h4 {
+            font-family: var(--font-heading);
+            font-size: 20px;
+            margin-bottom: var(--space-2);
+        }
+
+        .pillar-text p {
+            font-size: 14px;
+            color: var(--gray-600);
+        }
+
+        /* --- STUDENT STORIES --- */
+        .story-card {
+            background: var(--gray-100);
+            padding: var(--space-8);
+            border-radius: var(--radius-lg);
+            text-align: center;
+            border: 1px solid var(--gray-200);
+            border-top: 3px solid var(--turquoise);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.04);
+        }
+
+        .story-avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: var(--gray-400);
+            margin: 0 auto var(--space-4) auto;
+            background-size: cover;
+        }
+
+        .story-quote {
+            font-size: 16px;
+            font-style: italic;
+            color: var(--gray-800);
+            margin-bottom: var(--space-4);
+        }
+
+        .story-author {
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--turquoise);
+        }
+
+        /* --- PARTNERS --- */
+        .partners-strip {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: var(--space-12);
+            flex-wrap: wrap;
+            opacity: 0.5;
+            filter: grayscale(100%);
+        }
+
+        .partner-logo {
+            font-family: var(--font-heading);
+            font-size: 28px;
+        }
+
+        /* --- FORMS --- */
+        .form-box {
+            background: var(--white);
+            padding: var(--space-8);
+            border-radius: var(--radius-lg);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .form-group {
+            margin-bottom: var(--space-4);
+            text-align: left;
+        }
+
+        .form-label {
+            display: block;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--gray-800);
+            margin-bottom: var(--space-2);
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 12px 16px;
+            font-family: var(--font-body);
+            font-size: 15px;
+            border: 1.5px solid var(--gray-200);
+            border-radius: var(--radius-md);
+            outline: none;
+            transition: border-color 0.15s;
+        }
+
+        .form-input:focus {
+            border-color: var(--turquoise);
+            box-shadow: 0 0 0 3px rgba(42, 210, 201, 0.15);
+        }
+
+        /* --- FAQ --- */
+        .faq-item {
+            border-bottom: 1px solid var(--gray-200);
+            padding: var(--space-4) 0;
+        }
+
+        .faq-question {
+            display: flex;
+            justify-content: space-between;
+            font-weight: 600;
+            color: var(--black);
+            cursor: pointer;
+        }
+
+        .faq-question span {
+            color: var(--turquoise);
+        }
+
+        /* --- FOOTER --- */
+        .footer {
+            background: var(--near-black);
+            color: rgba(255, 255, 255, 0.6);
+            padding: var(--space-12) 0 var(--space-6) 0;
+        }
+
+        .footer h4 {
+            font-family: var(--font-heading);
+            font-size: 20px;
+            color: var(--white);
+            margin-bottom: var(--space-4);
+            letter-spacing: 0.05em;
+        }
+
+        .footer ul {
+            list-style: none;
+        }
+
+        .footer ul li {
+            margin-bottom: var(--space-2);
+        }
+
+        .footer a {
+            color: rgba(255, 255, 255, 0.6);
+            text-decoration: none;
+            transition: color 0.2s;
+            font-size: 14px;
+        }
+
+        .footer a:hover {
+            color: var(--turquoise);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            margin-top: var(--space-8);
+            padding-top: var(--space-4);
+            display: flex;
+            justify-content: space-between;
+            font-size: 12px;
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 12px;
+        }
+
+        .footer-social a {
+            width: 36px;
+            height: 36px;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 13px;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            transition: background 0.15s, color 0.15s;
+        }
+
+        .footer-social a:hover {
+            background: rgba(42, 210, 201, 0.25);
+            color: var(--white);
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar" aria-label="Primary">
+        <div class="container">
+            <a href="#" class="nav-brand">
+                <span class="nav-logo">BELGIUM <span>CAMPUS</span></span>
+                <span class="nav-tagline">iTversity</span>
+            </a>
+            <div class="nav-links">
+                <a href="#" class="nav-link" style="color: var(--turquoise);">Home</a>
+                <a href="#" class="nav-link">Qualifications</a>
+                <a href="#" class="nav-link">Campuses</a>
+                <a href="#" class="nav-link">Student Life</a>
+                <a href="#" class="btn btn-primary btn-md">Apply Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content">
+    <section class="hero" aria-labelledby="hero-heading">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+            <p class="hero-eyebrow">Belgium Campus iTversity</p>
+            <h1 class="hero-title" id="hero-heading">YOUR FUTURE IN TECH<br><span>STARTS HERE</span></h1>
+            <p class="hero-subtitle">Industry-aligned IT qualifications that open real opportunities.</p>
+            <div class="hero-ctas">
+                <a href="#" class="btn btn-primary btn-lg">Explore Qualifications</a>
+                <a href="#" class="btn btn-outline-white btn-lg">Attend an Open Day</a>
+            </div>
+            <div class="hero-meta">
+                <span class="badge badge-dark">CHE accredited pathways</span>
+                <span class="badge badge-dark">Work-integrated learning</span>
+                <span class="badge badge-yellow">2026 applications open</span>
+            </div>
+            <div class="stat-chips">
+                <div class="stat-chip"><b>90%+</b><span>Graduate employment</span></div>
+                <div class="stat-chip"><b>100+</b><span>Industry partners</span></div>
+                <div class="stat-chip"><b>3</b><span>SA campuses</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="intro-band" aria-label="Why Belgium Campus">
+        <div class="container">
+            <p><strong>Accredited IT qualifications</strong> across three campuses, co-designed with industry so
+                graduates are ready for real roles. Whether you are starting your first degree or specialising in
+                cybersecurity, you get structured support, modern labs, and a community that takes your ambitions
+                seriously.</p>
+            <p class="intro-band-aside">BUILD TALENT. BUILD FUTURE.</p>
+        </div>
+    </section>
+
+    <section class="section section-tint">
+        <div class="container">
+            <h2 class="h2">WHY CHOOSE BELGIUM CAMPUS?</h2>
+            <p class="lead">Industry-aligned teaching, small classes, and qualifications that open doors locally and
+                abroad. We combine academic depth with the pace of real tech teams &mdash; so you graduate speaking the
+                same language as employers.</p>
+
+            <div class="grid-3" style="row-gap: var(--space-8);">
+                <div class="pillar-text">
+                    <div class="pillar-icon">📈</div>
+                    <h4>90%+ Graduate Employment</h4>
+                    <p>Graduates step into roles with portfolios, references, and the soft skills teams expect from day
+                        one.</p>
+                </div>
+                <div class="pillar-text">
+                    <div class="pillar-icon">⚙️</div>
+                    <h4>Industry-Aligned Curriculum</h4>
+                    <p>Modules are stress-tested with partners so you learn what is in demand now, not five years ago.
+                    </p>
+                </div>
+                <div class="pillar-text">
+                    <div class="pillar-icon">👥</div>
+                    <h4>Small Classes &amp; Personal Support</h4>
+                    <p>Lecturers know your name, your strengths, and where you want to go &mdash; and they check in
+                        often.</p>
+                </div>
+                <div class="pillar-text">
+                    <div class="pillar-icon">🌍</div>
+                    <h4>Nationally &amp; Internationally Recognised</h4>
+                    <p>Credentials that respect South African quality standards and travel when you do.</p>
+                </div>
+                <div class="pillar-text">
+                    <div class="pillar-icon">💻</div>
+                    <h4>Real-World Projects &amp; Labs</h4>
+                    <p>From software builds to cyber ranges, you rehearse the same scenarios industry uses to hire and
+                        promote.</p>
+                </div>
+                <div class="pillar-text">
+                    <div class="pillar-icon">🏛️</div>
+                    <h4>Multiple Campuses, One Community</h4>
+                    <p>One ethos across Pretoria, Kempton Park, and Nelson Mandela Bay: curious, kind, and serious about
+                        craft.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-light">
+        <div class="container">
+            <h2 class="h2">QUALIFICATIONS OVERVIEW</h2>
+            <p class="lead">Accredited degrees and diplomas &mdash; each card opens full programme detail, subject
+                outlines, and career outcomes. Choose the pathway that best matches how you like to solve problems.</p>
+
+            <div class="grid-3">
+                <!-- Card 1 -->
+                <div class="card">
+                    <div class="card-body">
+                        <span class="card-tag">Degree</span>
+                        <h3 class="h3">Bachelor of Computing</h3>
+                        <p class="card-text">Data Science &amp; Software Engineering</p>
+                        <p class="card-meta">Deepen modelling, analytics, and full-stack delivery with team projects
+                            that mirror product squads.</p>
+                        <a href="#" class="card-link">Learn More →</a>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="card" style="border: 2px solid var(--turquoise);">
+                    <div class="card-body">
+                        <span class="card-tag">Degree</span>
+                        <h3 class="h3">Bachelor of IT</h3>
+                        <p class="card-text">Software Development</p>
+                        <p class="card-meta">A broad, builder-first degree for students who want to ship reliable
+                            software and understand engineering trade-offs.</p>
+                        <a href="#" class="card-link">Learn More →</a>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="card">
+                    <div class="card-body">
+                        <span class="card-tag">Diploma</span>
+                        <h3 class="h3">Diploma in IT</h3>
+                        <p class="card-text">Infrastructure &amp; Software Development</p>
+                        <p class="card-meta">Hands-on networking, systems, and coding foundations for fast entry into
+                            technical roles.</p>
+                        <a href="#" class="card-link">Learn More →</a>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="card">
+                    <div class="card-body">
+                        <span class="card-tag">Adv. Diploma</span>
+                        <h3 class="h3">Advanced Diploma in Cybersecurity</h3>
+                        <p class="card-text">Specialised, practical, industry-aligned</p>
+                        <p class="card-meta">Defensive operations, incident practice, and vendor-neutral labs that
+                            reward curiosity under pressure.</p>
+                        <a href="#" class="card-link">Learn More →</a>
+                    </div>
+                </div>
+                <!-- Card 5 -->
+                <div class="card">
+                    <div class="card-body">
+                        <span class="card-tag">Postgraduate</span>
+                        <h3 class="h3">Postgraduate Diploma in Cybersecurity Risk Management</h3>
+                        <p class="card-text">Strategic, governance-focused</p>
+                        <p class="card-meta">For professionals moving into GRC leadership: policies, assurance, and
+                            board-ready communication.</p>
+                        <a href="#" class="card-link">Learn More →</a>
+                    </div>
+                </div>
+                <!-- Card 6 CTA -->
+                <div class="card"
+                    style="background: var(--near-black); color: var(--white); justify-content: center; align-items: center; text-align: center;">
+                    <div class="card-body" style="justify-content: center;">
+                        <span class="card-tag" style="color: rgba(42,210,201,0.9);">Guidance</span>
+                        <h3 class="h3" style="color: var(--white);">Not Sure Where To Start?</h3>
+                        <p style="font-size: 14px; color: rgba(255,255,255,0.55); margin: var(--space-3) 0 var(--space-4);">
+                            Use our comparison guide to match duration, NQF level, and career intent side by side.</p>
+                        <a href="#" class="btn btn-primary btn-md">Compare Qualifications</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="h2">STUDENT STORIES</h2>
+            <p class="lead">Hear from recent graduates on the pace of learning, the quality of support, and how they
+                transitioned into industry with confidence.</p>
+            <div class="grid-3">
+                <div class="story-card">
+                    <div class="story-avatar"
+                        style="background-image: url('https://images.unsplash.com/photo-1531384441138-2736e62e0919?auto=format&fit=crop&w=150&q=80')">
+                    </div>
+                    <p class="story-quote">&ldquo;Belgium Campus gave me the confidence and skills to start my career before I
+                        even graduated.&rdquo;</p>
+                    <div class="story-author">Sarah M. &mdash; Bachelor of IT</div>
+                    <p class="story-role">Pretoria campus &middot; Software engineer intern &rarr; permanent offer</p>
+                </div>
+                <div class="story-card">
+                    <div class="story-avatar"
+                        style="background-image: url('https://images.unsplash.com/photo-1506277886164-e25aa3f4ef7f?auto=format&fit=crop&w=150&q=80')">
+                    </div>
+                    <p class="story-quote">&ldquo;The real-world projects meant I wasn't just learning theory, I was building
+                        actual solutions.&rdquo;</p>
+                    <div class="story-author">David K. &mdash; Bachelor of Computing</div>
+                    <p class="story-role">Kempton Park &middot; Team lead on capstone industry brief</p>
+                </div>
+                <div class="story-card">
+                    <div class="story-avatar"
+                        style="background-image: url('https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=150&q=80')">
+                    </div>
+                    <p class="story-quote">&ldquo;The cybersecurity labs are intense, exactly what you need to prepare for the
+                        industry.&rdquo;</p>
+                    <div class="story-author">Lerato T. &mdash; Adv. Diploma in Cybersecurity</div>
+                    <p class="story-role">Nelson Mandela Bay &middot; SOC analyst pathway</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-dark">
+        <div class="container">
+            <h2 class="h2" style="color: var(--white);">CAMPUS EXPERIENCE</h2>
+            <p class="lead">Discover a vibrant lifestyle, modern environments, and a true sense of belonging. Every
+                campus has modern labs, student lounges, and staff who show up for evening events and Saturday open days.
+            </p>
+
+            <div class="grid-3" style="margin-bottom: var(--space-8);">
+                <div class="card" style="background: transparent; border-color: rgba(255,255,255,0.1);">
+                    <div class="card-img"
+                        style="background-image: url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=600&q=80');">
+                    </div>
+                    <div class="card-body" style="padding: var(--space-4);">
+                        <h3 class="h3" style="color: var(--white); margin-bottom: 4px;">Pretoria Campus</h3>
+                        <p style="color: rgba(255,255,255,0.65); font-size: 14px; margin-bottom: var(--space-3);">Our
+                            flagship innovation hub &mdash; where industry briefs, hackathons, and guest lectures land
+                            first.</p>
+                        <ul class="campus-list">
+                            <li>High-touch lecturer studios &amp; project rooms</li>
+                            <li>Easy access for Gauteng school groups and parents</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="card" style="background: transparent; border-color: rgba(255,255,255,0.1);">
+                    <div class="card-img"
+                        style="background-image: url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=600&q=80');">
+                    </div>
+                    <div class="card-body" style="padding: var(--space-4);">
+                        <h3 class="h3" style="color: var(--white); margin-bottom: 4px;">Kempton Park</h3>
+                        <p style="color: rgba(255,255,255,0.65); font-size: 14px; margin-bottom: var(--space-3);">Connected
+                            and fast-paced &mdash; ideal if you thrive beside airports, logistics tech, and corporate
+                            partners.</p>
+                        <ul class="campus-list">
+                            <li>Strong commuter links across the East Rand</li>
+                            <li>Compact cohorts with tight-knit class culture</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="card" style="background: transparent; border-color: rgba(255,255,255,0.1);">
+                    <div class="card-img"
+                        style="background-image: url('https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=600&q=80');">
+                    </div>
+                    <div class="card-body" style="padding: var(--space-4);">
+                        <h3 class="h3" style="color: var(--white); margin-bottom: 4px;">Nelson Mandela Bay</h3>
+                        <p style="color: rgba(255,255,255,0.65); font-size: 14px; margin-bottom: var(--space-3);">Coastal
+                            living meets high tech &mdash; study hard, breathe deep, stay inspired.</p>
+                        <ul class="campus-list">
+                            <li>Growing digital hub with a close community feel</li>
+                            <li>Outdoor student life minutes from the waterfront</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center;">
+                <a href="#" class="btn btn-outline-white btn-lg">Explore Campuses</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container" style="text-align: center;">
+            <h2 class="h2">INDUSTRY PARTNERS &amp; ACHIEVEMENTS</h2>
+            <p class="partner-lead">Mentors, hiring managers, and tech leads routinely give feedback on our syllabi.
+                That keeps skills sharp and gives you a professional network long before graduation.</p>
+            <p
+                style="font-size: 11px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gray-400); margin-bottom: var(--space-6);">
+                Over 100 industry partners</p>
+            <div class="partners-strip">
+                <div class="partner-logo">MICROSOFT</div>
+                <div class="partner-logo">IBM</div>
+                <div class="partner-logo">CISCO</div>
+                <div class="partner-logo">AMAZON</div>
+                <div class="partner-logo">ORACLE</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-light">
+        <div class="container">
+            <div class="news-row-head">
+                <h2 class="h2 h2-left" style="margin-bottom: 0;">FEATURED NEWS / EVENTS</h2>
+                <a href="#" class="btn btn-secondary btn-sm">View All News</a>
+            </div>
+            <p class="lead">Highlights from campus life: events, facilities, and dates for your diary.</p>
+            <div class="grid-3">
+                <div class="card" style="flex-direction: column;">
+                    <div class="card-img"
+                        style="height: 160px; background-image: url('https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&w=600&q=80');">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-tag">Event</span>
+                        <h3 class="h3" style="font-size: 20px;">Annual Tech Hackathon 2026</h3>
+                        <p class="card-text">Join students across all campuses for a 48-hour coding marathon.</p>
+                        <a href="#" class="card-link">Read story &rarr;</a>
+                    </div>
+                </div>
+                <div class="card" style="flex-direction: column;">
+                    <div class="card-img"
+                        style="height: 160px; background-image: url('https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=600&q=80');">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-tag">News</span>
+                        <h3 class="h3" style="font-size: 20px;">New Cyber Lab Opens</h3>
+                        <p class="card-text">State-of-the-art facilities added to the Pretoria Campus.</p>
+                        <a href="#" class="card-link">Read story &rarr;</a>
+                    </div>
+                </div>
+                <div class="card" style="flex-direction: column;">
+                    <div class="card-img"
+                        style="height: 160px; background-image: url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=600&q=80');">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-tag">News</span>
+                        <h3 class="h3" style="font-size: 20px;">Open Day Dates Announced</h3>
+                        <p class="card-text">Book your campus visit and meet lecturers, students, and industry guests.
+                        </p>
+                        <a href="#" class="card-link">Read story &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container grid-2" style="align-items: flex-start;">
+
+            <div class="form-box" style="background: var(--gray-100); border: 1px solid var(--gray-200);">
+                <h3 class="h3">READY TO EXPLORE YOUR FUTURE IN IT?</h3>
+                <p style="font-size: 14px; color: var(--gray-600); margin-bottom: var(--space-6);">Share your details
+                    and our admissions team will follow up with programme options, campus information, and clear next
+                    steps.</p>
+
+                <div class="form-group">
+                    <label class="form-label">Full Name</label>
+                    <input type="text" class="form-input" placeholder="e.g. Thabo Nkosi">
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Email Address</label>
+                    <input type="email" class="form-input" placeholder="you@example.com">
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Phone Number</label>
+                    <input type="tel" class="form-input" placeholder="082 000 0000">
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Programme of Interest</label>
+                    <select class="form-input">
+                        <option>Select a programme...</option>
+                        <option>Bachelor of Computing</option>
+                        <option>Bachelor of IT</option>
+                        <option>Diploma in IT</option>
+                        <option>Advanced Diploma in Cybersecurity</option>
+                        <option>Postgraduate Diploma in Cybersecurity Risk Management</option>
+                    </select>
+                </div>
+                <button class="btn btn-primary btn-lg" style="width: 100%; margin-top: var(--space-2);">Request
+                    Info</button>
+                <p class="form-note">We process personal information in line with POPIA. You can opt out of marketing
+                    messages at any time.</p>
+            </div>
+
+            <div style="padding: var(--space-4);">
+                <h3 class="h3">FREQUENTLY ASKED QUESTIONS</h3>
+                <p style="color: var(--gray-600); margin-bottom: var(--space-6);">Common questions from applicants and
+                    parents. In the full FAQ, each topic expands to a detailed answer; this preview lists the themes we
+                    address most often.</p>
+
+                <div class="faq-item">
+                    <div class="faq-question">What are the admission requirements? <span>+</span></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Do you offer financial aid or bursaries? <span>+</span></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Are the qualifications internationally recognised? <span>+</span></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Can I study part-time or online? <span>+</span></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">How do I book a campus tour or open day? <span>+</span></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Which campus should I choose? <span>+</span></div>
+                </div>
+
+                <a href="#" class="btn btn-secondary btn-md" style="margin-top: var(--space-6);">View All FAQs</a>
+            </div>
+
+        </div>
+    </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="grid-3" style="grid-template-columns: 2fr 1fr 1fr 1fr;">
+                <div>
+                    <a href="#" class="nav-brand" style="margin-bottom: var(--space-4); display: inline-block;">
+                        <span class="nav-logo">BELGIUM <span>CAMPUS</span></span>
+                        <span class="nav-tagline">iTversity</span>
+                    </a>
+                    <p style="font-size: 14px; max-width: 300px; margin-bottom: var(--space-4);">Shaping Africa's future
+                        through world-class IT education.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook">f</a>
+                        <a href="#" aria-label="LinkedIn">in</a>
+                        <a href="#" aria-label="Instagram">ig</a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">Qualifications</a></li>
+                        <li><a href="#">Admissions</a></li>
+                        <li><a href="#">Student Portal</a></li>
+                        <li><a href="#">News & Events</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><a href="#">info@belgiumcampus.ac.za</a></li>
+                        <li><a href="#">010 593 5368</a></li>
+                        <li><a href="#">Book a Campus Tour</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Accreditations</h4>
+                    <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                        <span
+                            style="background: rgba(255,255,255,0.1); padding: 4px 8px; border-radius: 4px; font-size: 10px; font-weight: bold; letter-spacing: 0.1em;">CHE</span>
+                        <span
+                            style="background: rgba(255,255,255,0.1); padding: 4px 8px; border-radius: 4px; font-size: 10px; font-weight: bold; letter-spacing: 0.1em;">SAQA</span>
+                        <span
+                            style="background: rgba(255,255,255,0.1); padding: 4px 8px; border-radius: 4px; font-size: 10px; font-weight: bold; letter-spacing: 0.1em;">DHET</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Belgium Campus iTversity. All rights reserved.</span>
+                <div style="display: flex; gap: var(--space-4);">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
